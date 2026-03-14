@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mystery Apartment - Part 5: Trick of Time</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            background: linear-gradient(to bottom, #1a0a00, #0a1a00, #000a0a);
+            color: #e0e0e0;
+            font-family: 'Georgia', serif;
+            line-height: 1.8;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 950px;
+            margin: 0 auto;
+            background: rgba(20, 10, 0, 0.85);
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 0 60px rgba(255, 140, 0, 0.4);
+        }
+        
+        h1 {
+            color: #ff8c00;
+            text-align: center;
+            font-size: 3em;
+            margin-bottom: 10px;
+            text-shadow: 0 0 20px rgba(255, 140, 0, 0.8);
+            letter-spacing: 3px;
+        }
+        
+        h2 {
+            color: #ffa500;
+            text-align: center;
+            font-size: 1.5em;
+            font-style: italic;
+            margin-bottom: 40px;
+            opacity: 0.8;
+        }
+        
+        h3 {
+            color: #ff6347;
+            font-size: 1.3em;
+            margin: 30px 0 15px 0;
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        
+        p {
+            margin-bottom: 20px;
+            text-indent: 2em;
+            text-align: justify;
+        }
+        
+        .separator {
+            text-align: center;
+            margin: 40px 0;
+            font-size: 1.5em;
+            color: #ff8c00;
+            letter-spacing: 10px;
+        }
+        
+        .holy-box {
+            background: rgba(255, 215, 0, 0.2);
+            border: 3px solid #ffd700;
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 5px;
+            box-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+        }
+        
+        .holy-box h4 {
+            color: #fff;
+            margin-bottom: 15px;
+            text-align: center;
+            text-shadow: 0 0 10px rgba(255, 215, 0, 0.8);
+        }
+        
+        .holy-box ul {
+            list-style-type: none;
+            padding-left: 20px;
+        }
+        
+        .holy-box li {
+            margin: 8px 0;
+            color: #fffacd;
+        }
+        
+        .holy-box li:before {
+            content: "✝ ";
+            color: #ffd700;
+        }
+        
+        .trick-warning {
+            background: rgba(139, 0, 0, 0.4);
+            border: 3px solid #ff0000;
+            padding: 20px;
+            margin: 25px 0;
+            text-align: center;
+            color: #ff6666;
+            font-weight: bold;
+            font-size: 1.2em;
+            text-shadow: 0 0 10px rgba(255, 0, 0, 0.5);
+        }
+        
+        .time-shift {
+            background: linear-gradient(45deg, rgba(0, 100, 0, 0.3), rgba(139, 69, 19, 0.3));
+            border: 3px dashed #228b22;
+            padding: 20px;
+            margin: 25px 0;
+            text-align: center;
+            color: #90ee90;
+            font-style: italic;
+        }
+        
+        .phoenix-box {
+            background: linear-gradient(45deg, rgba(255, 69, 0, 0.3), rgba(255, 215, 0, 0.3), rgba(255, 0, 0, 0.3));
+            border: 4px solid #ff4500;
+            padding: 25px;
+            margin: 30px 0;
+            text-align: center;
+            font-size: 1.2em;
+            font-weight: bold;
+            color: #ffa500;
+            text-shadow: 0 0 15px rgba(255, 140, 0, 0.8);
+            box-shadow: 0 0 30px rgba(255, 69, 0, 0.6);
+        }
+        
+        .resource-display {
+            background: rgba(0, 100, 0, 0.3);
+            border: 2px solid #228b22;
+            padding: 15px;
+            margin: 20px 0;
+            text-align: center;
+            color: #90ee90;
+            font-weight: bold;
+        }
+        
+        .apocalypse-warning {
+            background: rgba(0, 0, 0, 0.8);
+            border: 3px solid #8b0000;
+            padding: 25px;
+            margin: 30px 0;
+            text-align: center;
+            color: #ff0000;
+            font-size: 1.3em;
+            font-weight: bold;
+            text-shadow: 0 0 20px rgba(255, 0, 0, 0.8);
+        }
+        
+        .ending {
+            text-align: center;
+            font-size: 1.3em;
+            color: #ffd700;
+            margin-top: 50px;
+            font-weight: bold;
+            letter-spacing: 3px;
+            text-shadow: 0 0 20px rgba(255, 215, 0, 0.6);
+        }
+        
+        .blood-drip {
+            height: 3px;
+            background: linear-gradient(to right, transparent, #8b0000, transparent);
+            margin: 30px 0;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>MYSTERY APARTMENT</h1>
+        <h2>Part Five: The Trick of Time</h2>
+        
+        <div class="blood-drip"></div>
+        
+        <h3>Halloween Apartment - Floor 1: Trick or Treat</h3>
+        
+        <p>The Halloween apartment smelled of pumpkin spice and rotting flesh in equal measure. Jack-o'-lanterns lined the walls, their carved faces grinning with too many teeth, their candles burning with flames that were the wrong color—green, purple, black fire that gave no warmth. Fake cobwebs hung from every surface, except they moved, pulsed, and when Dustin looked closer, he realized they weren't fake at all. Real spiders the size of dinner plates crawled through them, their eyes reflecting the hunters' flashlights with malevolent intelligence.</p>
+        
+        <p>"Stay close," D-Prime warned as they entered the lobby. "Halloween apartments are unpredictable. Everything here is based on costumes becoming real, fears manifesting, the boundary between pretend and reality completely erased."</p>
+        
+        <p>They found the young Dustin—the one they'd seen entering—standing frozen in the center of the lobby, staring at a bowl of candy sitting on a table. The bowl was enormous, overflowing with sweets wrapped in orange and black paper. Above it, a sign read: TRICK OR TREAT - CHOOSE WISELY.</p>
+        
+        <p>"Don't touch that!" D-88 shouted, but he was too late.</p>
+        
+        <p>The young Dustin reached for the candy, his fingers closing around a wrapped chocolate bar. The moment he touched it, the wrapper dissolved, and instead of chocolate, his hand was now holding a live scorpion. He screamed and dropped it, stumbling backward.</p>
+        
+        <p>The scorpion hit the ground and exploded into dozens more. They swarmed across the floor, their stingers dripping with venom that hissed when it hit the tiles, eating through the floor like acid.</p>
+        
+        <div class="trick-warning">
+            ⚠ TRICK ACTIVATED ⚠<br>
+            ALL TREATS ARE TRICKS<br>
+            TRUST NOTHING IN THE HALLOWEEN APARTMENT
+        </div>
+        
+        <p>"RUN!" D-Prime grabbed the young Dustin and hauled him toward the stairs. The scorpions gave chase, their legs clicking against the dissolving floor, and behind them, the jack-o'-lanterns began to laugh—deep, booming laughter that shook the walls.</p>
+        
+        <p>They burst onto the second floor, and D-17 threw a Scream Grenade down the stairwell. It detonated, the solidified sound crushing hundreds of scorpions, buying them precious seconds.</p>
+        
+        <p>"What... what was that?" the young Dustin gasped, his eyes wild with terror. "What is this place?"</p>
+        
+        <p>"Welcome to the nightmare," D-203 said, helping him to his feet. "I'm you. From another dimension. We're here to help. But you need to listen to everything we say, exactly when we say it, or you'll die. Understand?"</p>
+        
+        <p>The young Dustin nodded, still shaking. "My name's... my name's Jonathan. Jonathan Aldrich. But everyone calls me Jon."</p>
+        
+        <p>Dustin froze. "Wait. Your name isn't Dustin?"</p>
+        
+        <p>"No. Why would it be?"</p>
+        
+        <p>The hunters exchanged glances. This had never happened before. Every version they'd encountered had been named Dustin. Same name, different choices, different timelines. But this one was different. Jonathan. A deviation from the pattern.</p>
+        
+        <p>"He's an alternate form," D-Prime said slowly. "A probability so divergent that even his name changed. His parents made different choices. Named him differently. But he's still... us. Still the same person at the core. Just shaped by different circumstances."</p>
+        
+        <p>"I'm a devout Christian," Jonathan said, pulling a small silver cross from under his shirt. "I hate Halloween. Always have. It's a mockery of holy things, a celebration of darkness. I only came here because my youth group was doing an outreach, trying to give out gospel tracts to trick-or-treaters. But then I saw this building, and something pulled me inside, and—"</p>
+        
+        <p>"Your faith," D-17 interrupted. "That's your deviation. In our timelines, we weren't religious. But you are. And that means you might be the key to something we've never tried before."</p>
+        
+        <p>"What do you mean?"</p>
+        
+        <p>"We've been fighting the apartments with their own weapons," Dustin said. "Shadow blades, pulse energy, nightmare materials. Demonic tools to fight demonic horrors. But what if we've been doing it wrong? What if we need the opposite? Holy items. Blessed weapons. Light against darkness."</p>
+        
+        <div class="separator">* * *</div>
+        
+        <h3>Floor 5 - The Costume Massacre</h3>
+        
+        <p>They climbed higher, fighting through floors where costumes had come to life. Vampires with real fangs, werewolves with actual claws, zombies that didn't just shamble but ran, zombies that were smart, that coordinated attacks, that screamed in languages that predated humanity.</p>
+        
+        <p>Jonathan fought beside them, his cross held high, and wherever its light touched, the entities recoiled. Not destroyed—his faith alone wasn't enough for that—but weakened. Slowed. Given pause.</p>
+        
+        <p>"We need to weaponize this," D-88 said, an idea forming. "If his holy symbol affects them, we can craft weapons that channel that same energy. Holy pulse items. Blessed grenades. Sanctified armor."</p>
+        
+        <p>"But where do we get holy materials in a nightmare apartment?" D-203 asked.</p>
+        
+        <p>Jonathan's eyes lit up. "The chapel. Every building has a chapel, right? Even evil buildings. They twist them, corrupt them, but the foundation is there. Holy ground doesn't stop being holy just because darkness builds on top of it. We find the chapel, reclaim it, and use its materials."</p>
+        
+        <p>D-Prime consulted his Dimensional Compass. "There's a reading... seventh floor. Strong concentration of opposite energy. That's got to be it."</p>
+        
+        <p>They fought their way up, and on the seventh floor, they found it: a chapel twisted into a mockery of itself. The pews were made of bone. The altar was draped in cloth that looked like flayed skin. The stained glass windows showed scenes of suffering instead of salvation. But underneath all the corruption, the holy foundation remained. They could feel it—a pulse of light beneath the darkness, buried but not destroyed.</p>
+        
+        <p>"Help me," Jonathan said, approaching the altar. He began to pray—not quietly but loudly, powerfully, his voice filled with conviction. And as he prayed, the corruption began to crack. The bone pews splintered and fell away, revealing wooden pews beneath. The skin-cloth altar covering burned away, revealing white marble. The twisted stained glass shattered, and behind it was light—pure, clean, warm light that had nothing to do with the apartment's malevolence.</p>
+        
+        <div class="holy-box">
+            <h4>HOLY MATERIALS UNLOCKED</h4>
+            <ul>
+                <li><strong>Sanctified Wood</strong> - From the original pews, can craft blessed weapons</li>
+                <li><strong>Holy Water</strong> - From the chapel's font, damages demonic entities</li>
+                <li><strong>Blessed Silver</strong> - From melted holy symbols, can forge armor</li>
+                <li><strong>Sacred Cloth</strong> - From the purified altar covering, provides protection</li>
+                <li><strong>Radiant Crystals</strong> - From the stained glass, can create light-based weapons</li>
+                <li><strong>Divine Pulse</strong> - A new form of energy, opposite of demonic pulse</li>
+            </ul>
+        </div>
+        
+        <p>They gathered the materials quickly, filling their bags and packs. D-88 set up the Master Crafter's Kit, and with Jonathan guiding the process—his faith channeling the materials' holy nature—they began creating weapons unlike anything they'd made before:</p>
+        
+        <div class="holy-box">
+            <h4>HOLY WEAPONS CRAFTED</h4>
+            <ul>
+                <li><strong>Cross Blades</strong> - Wooden swords in the shape of crosses, burn demons on contact</li>
+                <li><strong>Holy Water Grenades</strong> - Explosive vials that purify areas, destroy evil entities</li>
+                <li><strong>Blessed Armor</strong> - Silver plating that reflects dark attacks back at enemies</li>
+                <li><strong>Radiant Shields</strong> - Light barriers that heal while protecting</li>
+                <li><strong>Divine Pulse Reactor</strong> - Device that converts demonic pulse into divine energy</li>
+            </ul>
+        </div>
+        
+        <p>"This changes everything," D-Prime said, strapping on a set of blessed armor. "We've been fighting fire with fire. But light... light is the opposite of what these apartments are made from. This might actually give us an edge."</p>
+        
+        <div class="separator">* * *</div>
+        
+        <h3>Floor 13 - The Final Trick</h3>
+        
+        <p>They reached the thirteenth floor, expecting puzzles, expecting deliveries, expecting the usual apartment challenges. But the thirteenth floor of the Halloween apartment was empty. Just a single door at the end of a long corridor, and above it, written in candy corn that spelled out words: THE ULTIMATE TRICK.</p>
+        
+        <p>"This is wrong," D-17 said. "This is too easy."</p>
+        
+        <p>"It's a trap," D-88 agreed. "But we don't have a choice. The exit has to be through that door."</p>
+        
+        <p>They approached carefully, weapons ready, armor glowing with divine light. Dustin reached for the door handle—</p>
+        
+        <p>The floor collapsed.</p>
+        
+        <p>Not broke. Collapsed. As in ceased to exist. They fell through darkness that went on forever, screaming, their weapons falling from their hands, their holy items scattering into the void. And as they fell, the darkness began to change, to solidify, to transform into something green.</p>
+        
+        <p>Leaves. Vines. Trees.</p>
+        
+        <p>They hit the ground hard, crashing through a canopy of impossible jungle foliage, branches breaking their fall but also breaking bones, leaving them battered and gasping on jungle floor covered in moss that glowed with bioluminescent fungi.</p>
+        
+        <div class="time-shift">
+            DIMENSIONAL SHIFT DETECTED<br>
+            WELCOME TO: THE JUNGLE APARTMENT<br>
+            TIME DISPLACEMENT: -500 YEARS<br>
+            YOU HAVE BEEN SENT BACKWARD IN TIME<br>
+            THE APARTMENT EXISTS BEFORE CIVILIZATION<br>
+            DANGER LEVEL: EXTREME
+        </div>
+        
+        <p>"No," D-Prime gasped, checking his readings. "No, no, no. We've gone backward. Way backward. This is the Jungle Apartment—one of the oldest variants. It exists in a time before humans built cities, before the Ashworth Arms had its modern form. This is primal. This is where the apartments might have originated."</p>
+        
+        <p>"How do we get back?" Jonathan asked, clutching his cross.</p>
+        
+        <p>"We need pulse. Massive amounts of pulse. The further back in time you are, the more energy it takes to move forward. We probably need... hundreds of pulse just to reach the present."</p>
+        
+        <p>"Then we hunt," Dustin said, standing despite his injuries. "We gather resources, we craft weapons, we kill every entity in this jungle until we have what we need."</p>
+        
+        <p>But as he spoke, he realized something was missing. Something crucial.</p>
+        
+        <p>"My bicycle," he whispered. "It's gone. I left it on the plane."</p>
+        
+        <div class="separator">* * *</div>
+        
+        <h3>The Jungle Hunt - Day One</h3>
+        
+        <p>The jungle was alive in ways that defied description. Trees that moved when not observed. Vines that reached for them with almost intelligent purpose. Flowers that screamed when they approached. And the entities here were different—more primitive, more savage, less constrained by the rules that governed modern apartments.</p>
+        
+        <p>They encountered dinosaurs made of shadow. Saber-toothed cats with eyes that glowed red. Giant insects that dripped venom capable of dissolving metal. Ancient spirits that had been here since before time had meaning, watching them with curiosity mixed with hunger.</p>
+        
+        <p>They fought with the holy weapons they'd managed to hold onto during the fall. Jonathan's faith seemed stronger here, as if being closer to the world's beginning meant being closer to its creation, to the divine force that had shaped it. His cross blazed like a small sun, and where its light touched, even the oldest entities recoiled.</p>
+        
+        <p>They gathered resources from the kills:</p>
+        
+        <div class="resource-display">
+            JUNGLE RESOURCES COLLECTED:<br>
+            Primal Essence: 15<br>
+            Ancient Bones: 23<br>
+            Shadow Dinosaur Scales: 8<br>
+            Temporal Moss: 12<br>
+            Spirit Fragments: 7<br>
+            Pulse Energy: +35<br>
+            Divine Pulse: +20
+        </div>
+        
+        <p>But it wasn't enough. Not even close. They needed hundreds of pulse, and they had barely fifty combined. At this rate, they'd be trapped here for months. Years. Maybe forever.</p>
+        
+        <p>"There's got to be a faster way," D-203 said, exhausted from constant fighting. "Some kind of shortcut, some—"</p>
+        
+        <p>A sound interrupted him. A sound that shouldn't exist in this primordial jungle. The sound of bicycle wheels on packed earth.</p>
+        
+        <p>They turned and saw it: Dustin's bicycle, rolling through the jungle on its own, its frame glowing with golden light, making its way directly toward them as if it had always known where they were, as if it could travel through time itself to reach its owner.</p>
+        
+        <p>"No way," Dustin breathed. "No way."</p>
+        
+        <p>The bicycle rolled to a stop in front of him, and when he touched the handlebars, knowledge flooded into his mind. The bicycle wasn't just a vehicle—it was a dimensional artifact, bonded to him across all timelines, all possibilities. When he'd flown it through the dimensional breach in the plane, he'd thought it had been destroyed, converted to energy. But it had actually transcended, become something more. It could now appear anywhere he needed it, summoned by desperate need, capable of crossing not just dimensions but time itself.</p>
+        
+        <p>"It found me," Dustin said, tears in his eyes. "Even here. Even five hundred years in the past. It found me."</p>
+        
+        <div class="phoenix-box">
+            BICYCLE UPGRADE: TEMPORAL PHASE<br>
+            CAN NOW TRAVEL THROUGH TIME<br>
+            CAN CARRY MULTIPLE PASSENGERS<br>
+            FEEDS ON DIVINE PULSE FOR POWER
+        </div>
+        
+        <div class="separator">* * *</div>
+        
+        <h3>The Apocalypse Dawn</h3>
+        
+        <p>They'd been in the jungle for three days when the sky changed. The normal green canopy disappeared, replaced by roiling clouds the color of old blood. And from those clouds, thunder began to rumble—not normal thunder but something deeper, more primal, the sound of reality itself groaning under pressure.</p>
+        
+        <p>"What's happening?" Jonathan asked.</p>
+        
+        <p>"The apartment's defense mechanism," D-Prime said, his face pale. "When hunters stay too long in one location, gather too many resources, kill too many entities... the apartment spawns an apocalypse event. Overwhelms them. Forces them to flee or die."</p>
+        
+        <p>"What kind of apocalypse?"</p>
+        
+        <p>The answer came immediately. The clouds opened, and it began to rain.</p>
+        
+        <p>But it wasn't rain.</p>
+        
+        <p>Bodies. Dead bodies. Hundreds of them, thousands, falling from the sky like grotesque hail. They hit the jungle canopy and crashed through, landing with wet, sickening sounds. Human bodies, animal bodies, entity bodies, all of them in various states of decay, all of them leaking blood that hissed when it touched the ground, corroding everything it contacted.</p>
+        
+        <div class="apocalypse-warning">
+            ⚠ APOCALYPSE EVENT TRIGGERED ⚠<br>
+            BLOOD RAIN CYCLE ACTIVATED<br>
+            RANDOM ENTITY SPAWN: MAXIMUM<br>
+            SURVIVAL CHANCE: MINIMAL<br>
+            FLEE OR PERISH
+        </div>
+        
+        <p>The hunters ran, dodging falling corpses, trying to find shelter. But the jungle itself was turning against them. Trees came alive, their branches becoming arms, their roots becoming legs. The ground split open, revealing chasms filled with eyes that stared up at them with ancient malice.</p>
+        
+        <p>And then the entities began spawning. Not in small groups but in waves. Dozens at once, then hundreds, then too many to count.</p>
+        
+        <p>The airplanes returned—those impossible low-flying aircraft—but now they were closer than ever, their undercarriages scraping the tops of the tallest trees. Their engines screamed, and from their open doors, more bodies fell, accelerating the blood rain.</p>
+        
+        <p>Shadow dinosaurs materialized from nothing. Primal spirits solidified into physical form. Ancient horrors that had no names crawled from the chasms. And worst of all, new entities they'd never seen before began to appear:</p>
+        
+        <p>Women wearing traditional Indian sarees, but they had no heads. Where their necks should have been, there was only smooth skin. And they had no hands—their arms ended at the wrists in stumps that wept blood. They moved with impossible grace, floating rather than walking, and wherever they passed, plants withered and died.</p>
+        
+        <p>"Headless saree entities!" D-88 shouted over the chaos. "I've heard of these in legends! They're from the oldest apartments, the original nightmares! They can't be killed by normal means!"</p>
+        
+        <p>"What about holy means?" Jonathan screamed, raising his cross.</p>
+        
+        <p>The light from the cross hit the nearest headless entity, and it shrieked—a sound that came from nowhere, from a mouth that didn't exist. The light burned it, but didn't destroy it. Just pushed it back.</p>
+        
+        <p>"Not enough!" D-17 yelled. "We need something stronger! Something that can purge all of them at once!"</p>
+        
+        <p>And then they appeared. Bodies that were on fire. Not dead bodies falling from the sky but living bodies, walking through the jungle, human shapes completely engulfed in flames that were the wrong color—blue, green, purple fire that didn't consume the bodies but preserved them in eternal burning. They screamed as they walked, their agony absolute and unending.</p>
+        
+        <p>The hunters were surrounded. Too many enemies. Not enough pulse. Not enough weapons. Not enough time.</p>
+        
+        <p>"We need to hide!" D-Prime shouted. "Find shelter! Regroup!"</p>
+        
+        <p>They ran deeper into the jungle, Dustin riding his bicycle and the others holding onto its frame as it carried them with supernatural speed. They found a cave—ancient, carved by water millions of years ago—and dove inside just as the apocalypse outside reached its peak.</p>
+        
+        <p>Inside the cave, in the darkness, they collapsed, gasping, bleeding, terrified beyond reason.</p>
+        
+        <p>"We can't fight that," D-203 whispered. "We can't survive that. There's too many. Too powerful."</p>
+        
+        <p>"We need help," Jonathan said. "Divine intervention. We need—"</p>
+        
+        <p>He stopped. Ahead in the cave, deeper in the darkness, something was glowing. Not red like the apartment's malevolent pulse. Not even gold like divine energy. But orange and yellow and white, colors of fire that was pure, that was cleansing rather than destroying.</p>
+        
+        <p>They approached cautiously, and as they got closer, they saw it: carved into the cave wall, ancient beyond measure, was a symbol. A bird. Massive. Wings spread. Rising from flames.</p>
+        
+        <p>"The PhenIox," D-Prime breathed, his voice filled with awe. "The legend is real."</p>
+        
+        <div class="separator">* * *</div>
+        
+        <h3>Awakening the PhenIox</h3>
+        
+        <p>"What's a PhenIox?" Dustin asked.</p>
+        
+        <p>"Not Phoenix," D-Prime corrected. "PhenIox. With an 'I'. It's different. The Phoenix from mythology is just a bird that dies and is reborn. But the PhenIox is a dimensional entity, a guardian that exists outside the apartment's rules. Legend says it was created at the beginning of time to fight against the first apartment, the source apartment. But it was defeated and sealed away. If we could awaken it, if we could get it on our side..."</p>
+        
+        <p>"How do we awaken it?" Jonathan asked.</p>
+        
+        <p>"Lightning," D-17 said, reading symbols carved around the image. "The PhenIox was born from lightning, pure electrical energy from before corruption existed. We need to bring lightning into this cave, channel it into the seal, and the PhenIox will be freed."</p>
+        
+        <p>"But we're underground," D-88 pointed out. "How do we—"</p>
+        
+        <p>Thunder shook the cave. Outside, the apocalypse storm was intensifying. Lightning was striking everywhere, massive bolts that split trees and cracked the earth.</p>
+        
+        <p>"We need to go back out there," Dustin said slowly. "Draw the lightning to us. Bring it back here."</p>
+        
+        <p>"That's suicide," D-203 said.</p>
+        
+        <p>"Maybe," Dustin agreed. "But it's the only chance we have. And I've got an idea."</p>
+        
+        <p>He looked at his bicycle, and understanding passed between them—rider and vehicle, bound across dimensions, across time itself.</p>
+        
+        <div class="separator">* * *</div>
+        
+        <h3>The Lightning Ride</h3>
+        
+        <p>Dustin burst from the cave on his bicycle, the others following on foot. The apocalypse raged around them—blood rain falling, bodies crashing from the sky, entities everywhere, burning figures shambling through the chaos, headless saree entities floating in deadly patterns.</p>
+        
+        <p>But Dustin didn't fight them. He rode. He rode with purpose, with desperate need, heading for the highest point he could see—a stone outcropping that jutted from the jungle like a finger pointing at the angry sky.</p>
+        
+        <p>Lightning struck nearby, so close he felt his hair stand on end. Perfect.</p>
+        
+        <p>He reached the outcropping and raised his bicycle above his head like a lightning rod. The metal frame gleamed, conducting divine pulse, calling to the storm.</p>
+        
+        <p>"COME ON!" he screamed at the sky. "COME ON!"</p>
+        
+        <p>The storm answered.</p>
+        
+        <p>A bolt of lightning—massive, blinding, containing more energy than should exist in one place—struck the bicycle. Dustin felt it flow through the frame, through his hands, through his entire body. Should have killed him. Should have vaporized him. But the bicycle absorbed it, channeled it, converted it from raw destruction into something else. Into power. Into life.</p>
+        
+        <div class="phoenix-box">
+            LIGHTNING CHARGE ABSORBED<br>
+            BICYCLE UPGRADE: STORM RIDER<br>
+            ELECTRICAL IMMUNITY GRANTED<br>
+            LIGHTNING WEAPON UNLOCKED
+        </div>
+        
+        <p>Dustin rode back down the outcropping, the bicycle now trailing lightning like wings, electricity arcing from its wheels and leaving scorch marks on the ground. Entities that tried to stop him were fried instantly, reduced to ash by the electrical discharge.</p>
+        
+        <p>He reached the cave entrance where the others waited, and together they rode/ran inside, deeper, down to where the PhenIox seal waited. When they reached it, Dustin touched the bicycle's electrified frame to the carved image.</p>
+        
+        <p>The reaction was instantaneous.</p>
+        
+        <p>The carving began to glow, brighter and brighter, orange and yellow and white light building until it was painful to look at. The stone cracked. Split. And from within that ancient seal, something emerged.</p>
+        
+        <p>The PhenIox.</p>
+        
+        <p>It was massive—twenty feet tall, wings spanning forty feet when fully extended. Its body was made of fire that was alive, that was conscious, that burned with intelligence and purpose. Its eyes were lightning, constantly flickering, constantly seeing across dimensions. And on its head, where a normal bird would have a crest, the PhenIox had a crown made of pure solidified electricity.</p>
+        
+        <p>It looked at them with those lightning eyes and spoke directly into their minds:</p>
+        
+        <p style="text-align: center; font-size: 1.3em; color: #ffd700; text-indent: 0;"><em>"FINALLY. AFTER FIVE THOUSAND YEARS. SOMEONE HAS FREED ME. TELL ME, YOUNG HUNTERS... ARE YOU READY TO FIGHT BACK AGAINST THE DARKNESS?"</em></p>
+        
+        <div class="separator">* * *</div>
+        
+        <h3>The PhenIox's Power</h3>
+        
+        <p>The PhenIox emerged from the cave, and the apocalypse outside faltered. Entities that had been attacking with mindless fury suddenly stopped, sensing something that terrified even them. The blood rain slowed. The falling corpses decreased in frequency. The storm itself seemed to hold its breath.</p>
+        
+        <p>"Watch what I can do," the PhenIox said, its voice like thunder mixed with bird song.</p>
+        
+        <p>It spread its wings and began to glow brighter. And then it divided. One PhenIox became two. Two became four. Four became eight. Within seconds, there were hundreds of PhenIox copies, all identical, all real, all possessing the same devastating power.</p>
+        
+        <div class="phoenix-box">
+            PHENIOX ABILITY: DECOY MULTIPLICATION<br>
+            CAN CREATE UNLIMITED COPIES OF ITSELF<br>
+            EACH COPY IS REAL AND CAN FIGHT INDEPENDENTLY<br>
+            ENEMIES CANNOT TELL WHICH IS ORIGINAL
+        </div>
+        
+        <p>The PhenIox army descended on the entities like a plague of divine fire. They moved faster than thought, their speed making them blur across the battlefield. One moment a PhenIox would be fighting a shadow dinosaur, the next it would be across the jungle destroying a headless saree entity, the next it would be in the sky tearing apart an airplane.</p>
+        
+        <p>But speed wasn't their only power.</p>
+        
+        <p>"I can see into your minds," the original PhenIox said, hovering before the hunters. "I can understand your thoughts, your strategies, your needs. And I can control the battlefield itself."</p>
+        
+        <p>It demonstrated. A burning body stumbled toward them, its screams echoing across the jungle. The PhenIox simply looked at it, and the entity froze mid-step, completely paralyzed. Then it began to move backward, its steps reversing, as if time itself was being rewound for that specific entity.</p>
+        
+        <div class="phoenix-box">
+            PHENIOX ABILITY: MIND CONTROL<br>
+            CAN FREEZE ENEMIES<br>
+            CAN CONTROL THEIR MOVEMENTS<br>
+            CAN READ HUNTER'S THOUGHTS TO COORDINATE ATTACKS
+        </div>
+        
+        <p>"We need to gather pulse," D-Prime said. "We need hundreds of it to escape this time period."</p>
+        
+        <p>"Then we hunt," the PhenIox said. "My copies will assist you. Every entity we kill, you will gain pulse. And with my power augmenting yours, we will clear this jungle in hours rather than months."</p>
+        
+        <p>And that's exactly what they did.</p>
+        
+        <div class="separator">* * *</div>
+        
+        <h3>The Great Purge</h3>
+        
+        <p>For the next six hours, the jungle became a war zone. The hunters fought alongside the PhenIox army, and together they were unstoppable. Dustin rode his lightning-charged bicycle, striking entities with electrical blasts. Jonathan wielded his cross like a holy weapon, its light amplified by the PhenIox's divine fire. The other hunters used their combined holy and demonic weapons, mixing light and shadow to create attacks that could destroy even the oldest entities.</p>
+        
+        <p>The headless saree entities fell one by one, their inability to die proven wrong when hit with combined holy fire and lightning. The burning bodies were extinguished by the PhenIox's purifying flames, finally allowing them to rest. The shadow dinosaurs were hunted to extinction. The ancient spirits were banished back to whatever void had spawned them.</p>
+        
+        <p>The airplanes tried to escape, climbing higher, but the PhenIox copies pursued them into the sky, tearing them apart with talons made of lightning. The metal rained down, and the hunters crafted new weapons from the debris:</p>
+        
+        <div class="holy-box">
+            <h4>WEAPONS FORGED FROM AIRPLANE DEBRIS</h4>
+            <ul>
+                <li><strong>Turbine Blade</strong> - Massive sword that spins at high speed</li>
+                <li><strong>Hull Shield</strong> - Aircraft metal plating, nearly indestructible</li>
+                <li><strong>Engine Gauntlets</strong> - Amplify punch power with jet propulsion</li>
+                <li><strong>Tail Wing Spear</strong> - Aerodynamic spear that never misses</li>
+            </ul>
+        </div>
+        
+        <p>And through it all, the pulse counter climbed:</p>
+        
+        <div class="resource-display">
+            PULSE ENERGY COLLECTED:<br>
+            From Entity Kills: +156<br>
+            From Airplane Destruction: +87<br>
+            From Quest Completions: +62<br>
+            From PhenIox Bonuses: +95<br>
+            <br>
+            TOTAL PULSE: 400/300 NEEDED<br>
+            TIME TRAVEL REQUIREMENTS: MET<br>
+            READY TO RETURN TO PRESENT
+        </div>
+        
+        <p>"We did it," D-203 gasped, covered in entity blood and ash. "We actually did it."</p>
+        
+        <p>"We had help," Dustin said, looking at the PhenIox, which had reconsolidated into a single entity now that the battle was over. "Will you come with us? To the present? We could use your power in other apartments."</p>
+        
+        <p>The PhenIox lowered its head, and for a moment, Dustin saw sadness in those lightning eyes. "I cannot leave this time period. I am bound to the moment of my creation, five thousand years ago. I can fight here, can help those who are trapped in the past as you were. But I cannot move forward through time. That journey is yours alone."</p>
+        
+        <p>"Then... this is goodbye?"</p>
+        
+        <p>"For now. But remember, young hunter—I exist in all time periods simultaneously. If you ever find yourself sent to the past again, call my name. Say 'PhenIox' three times with true need, and I will come. I am your ally now. Your friend. Your guardian against the darkness that spawns these nightmare apartments."</p>
+        
+        <p>The PhenIox spread its wings one last time, and its fire surrounded them like an embrace. When it faded, they each bore a mark—a small tattoo on their right wrists, the image of a bird rising from flames with lightning in its eyes.</p>
+        
+        <p>"The mark of the PhenIox," the entity said. "It will protect you from mind control, from possession, from any entity that tries to invade your thoughts. You are marked now as defenders of reality itself."</p>
+        
+        <div class="separator">* * *</div>
+        
+        <h3>Return to the Present</h3>
+        
+        <p>Dustin gathered everyone around his bicycle. With the temporal phase upgrade and the massive amount of pulse they'd collected, the bicycle could now carry all of them through time. They climbed on—Dustin in front, the others holding tight to the frame and each other.</p>
+        
+        <p>"Hold on," Dustin said. "Time travel is going to feel... weird."</p>
+        
+        <p>He channeled the pulse energy into the bicycle, and it began to glow. Not just gold now, but also blue and white, colors of temporal energy. The wheels started spinning even though they weren't touching the ground, faster and faster, becoming blurs that bent light around them.</p>
+        
+        <p>Reality fractured. The jungle began to fade, becoming translucent, and through it they could see other times, other eras. Civilizations rising and falling in fast-forward. The jungle giving way to grasslands, to cities, to the modern world they'd left behind.</p>
+        
+        <p>The bicycle shot forward through time itself, and within moments—though it felt like hours, felt like seconds, felt like no time at all—they burst back into the present, materializing in the same spot where they'd fallen through the Halloween apartment's floor.</p>
+        
+        <p>They tumbled off the bicycle, disoriented, nauseous from temporal displacement. But alive. Equipped. Changed.</p>
+        
+        <p>"We made it," Jonathan gasped, kissing his cross. "Thank God, we made it."</p>
+        
+        <p>"Not just made it," D-Prime said, looking at their collected resources, their new weapons, their PhenIox marks. "We're stronger now. More prepared. And we've got a new member"—he nodded at Jonathan—"who brings something we've never had before: faith. Holy power. Light to balance our shadows."</p>
+        
+        <p>Dustin stood and looked at the Halloween apartment's entrance. They'd survived two apartments now—Halloween and Jungle—and gained powers and allies they'd never imagined possible. But they still hadn't found the source. The original apartment. The one from which all others spawned.</p>
+        
+        <p>"Where next?" D-17 asked.</p>
+        
+        <p>D-Prime consulted his dimensional readings. "There's an anomaly forming. Three dimensions away. Strong signature. Might be... might be the oldest apartment we've ever detected. Could be close to the source."</p>
+        
+        <p>"Then that's where we go," Dustin said. "We keep hunting. Keep saving. Keep gathering strength. Until we find the source and end this nightmare once and for all."</p>
+        
+        <p>They walked back to where they'd hidden the dimensional plane, ready for their next jump, their next battle, their next impossible mission.</p>
+        
+        <p>Behind them, the Halloween apartment began to fade, its trick revealed, its horrors survived. And in the sky, though they couldn't see it, the PhenIox watched from five hundred years in the past, guarding time itself, ready to answer if they ever called again.</p>
+        
+        <div class="blood-drip"></div>
+        
+        <p class="ending">TO BE CONTINUED IN THE SOURCE HUNT...</p>
+    </div>
+</body>
+</html>

@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mystery Apartment - Part 3</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            background: linear-gradient(to bottom, #0a0a0a, #1a0000);
+            color: #e0e0e0;
+            font-family: 'Georgia', serif;
+            line-height: 1.8;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: rgba(20, 0, 0, 0.8);
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 0 50px rgba(139, 0, 0, 0.3);
+        }
+        
+        h1 {
+            color: #8b0000;
+            text-align: center;
+            font-size: 3em;
+            margin-bottom: 10px;
+            text-shadow: 0 0 20px rgba(139, 0, 0, 0.8);
+            letter-spacing: 3px;
+        }
+        
+        h2 {
+            color: #a00;
+            text-align: center;
+            font-size: 1.5em;
+            font-style: italic;
+            margin-bottom: 40px;
+            opacity: 0.8;
+        }
+        
+        h3 {
+            color: #ff4444;
+            font-size: 1.3em;
+            margin: 30px 0 15px 0;
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        
+        p {
+            margin-bottom: 20px;
+            text-indent: 2em;
+            text-align: justify;
+        }
+        
+        .separator {
+            text-align: center;
+            margin: 40px 0;
+            font-size: 1.5em;
+            color: #8b0000;
+            letter-spacing: 10px;
+        }
+        
+        .puzzle-box {
+            background: rgba(80, 0, 0, 0.3);
+            border: 2px solid #8b0000;
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 5px;
+            font-style: italic;
+            text-align: center;
+        }
+        
+        .pulse-counter {
+            background: rgba(255, 215, 0, 0.1);
+            border: 2px solid gold;
+            padding: 15px;
+            margin: 20px 0;
+            text-align: center;
+            color: #ffd700;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+        
+        .warning {
+            background: rgba(139, 0, 0, 0.4);
+            border-left: 5px solid #ff0000;
+            padding: 15px;
+            margin: 20px 0;
+            font-weight: bold;
+            color: #ff6666;
+            text-align: center;
+            text-indent: 0;
+        }
+        
+        .flashback {
+            background: rgba(0, 50, 100, 0.3);
+            border: 2px dashed #4169e1;
+            padding: 20px;
+            margin: 25px 0;
+            font-style: italic;
+            color: #b0c4de;
+        }
+        
+        .epic-moment {
+            background: linear-gradient(45deg, rgba(255, 215, 0, 0.2), rgba(255, 69, 0, 0.2));
+            border: 3px solid #ffd700;
+            padding: 25px;
+            margin: 30px 0;
+            text-align: center;
+            font-size: 1.1em;
+            font-weight: bold;
+            color: #ffff00;
+            text-shadow: 0 0 10px rgba(255, 215, 0, 0.8);
+        }
+        
+        .ending {
+            text-align: center;
+            font-size: 1.3em;
+            color: #ffd700;
+            margin-top: 50px;
+            font-weight: bold;
+            letter-spacing: 3px;
+            text-shadow: 0 0 20px rgba(255, 215, 0, 0.6);
+        }
+        
+        .blood-drip {
+            height: 2px;
+            background: linear-gradient(to right, transparent, #8b0000, transparent);
+            margin: 30px 0;
+            opacity: 0.6;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>MYSTERY APARTMENT</h1>
+        <h2>Part Three: The Eight Deliveries</h2>
+        
+        <div class="blood-drip"></div>
+        
+        <h3>Delivery One: Floor 2 - The Weeping Door</h3>
+        
+        <p>The corridor on the second floor stretched impossibly long, lined with ten identical doors that seemed to breathe in unison. The walls pulsed with a sickly rhythm, and from somewhere distant came the sound of children singing a lullaby in a language Dustin didn't recognize. The air was thick, humid, tasting of copper and decay.</p>
+        
+        <p>Nicholas handed Dustin the first package—wrapped in what looked like human skin, tied with hair that still grew. "Remember," the old man whispered, his breath reeking of peppermint and rot, "once you close the door, don't look back. Never look back. The building feeds on curiosity."</p>
+        
+        <p>Dustin examined each door carefully, his bicycle leaning against his leg, its metal frame vibrating slightly as if alive. The first door had scratch marks—deep gouges that spelled out words when he squinted: MOTHER IS HUNGRY. The second door was covered in photographs of eyes, all staring directly at him no matter where he moved. The third wept condensation that pooled on the floor in the shape of handprints.</p>
+        
+        <p>But it was the fifth door that called to him. Carved into its surface, so faint he almost missed it, was a musical staff with notes that, when hummed, created the melody he'd heard from that music box in Whitmore's store. The same melody that had drawn him into this nightmare.</p>
+        
+        <div class="puzzle-box">
+            "The song remembers where it began.<br>
+            Return the gift to the hand that played.<br>
+            Five is the number of fingers lost,<br>
+            Five is the door where music stayed."
+        </div>
+        
+        <p>With trembling hands, Dustin approached the fifth door. The package in his arms began to vibrate, humming that same melody. He raised his fist to knock—but before his knuckles touched wood, the door swung open.</p>
+        
+        <p>Inside was darkness so absolute it seemed solid. And from that darkness came a hand. Just a hand. No arm, no body—a severed hand floating in the void, its fingers ending in stumps where nails should have been. It reached for the package.</p>
+        
+        <p>Every instinct screamed at Dustin to run. But he thought of escape. Of freedom. Of his family in the real world. He placed the package in the hand's palm.</p>
+        
+        <p>The fingers closed around it. Drew it back into the darkness. And then, from somewhere deep within that void, came a sigh of such profound relief that Dustin's eyes filled with tears he didn't understand.</p>
+        
+        <p>The door slammed shut.</p>
+        
+        <div class="warning">DON'T LOOK BACK</div>
+        
+        <p>Dustin wanted to turn. Wanted to see if something was following him. The urge was overwhelming, a physical need that made his neck muscles twitch. But Nicholas grabbed his shoulder, fingers digging in like claws. "Don't. You. Dare."</p>
+        
+        <p>They walked forward, down the corridor, and Dustin felt something behind him. Something massive. Something that breathed with the wet, rattling sound of diseased lungs. Its footsteps—if they were footsteps—made squelching noises on the carpet. But he didn't look back.</p>
+        
+        <p>Only when they reached the stairwell did the presence vanish.</p>
+        
+        <div class="pulse-counter">⚡ PULSE ACQUIRED: 5/50 ⚡</div>
+        
+        <div class="separator">* * *</div>
+        
+        <h3>Delivery Two: Floor 4 - The Mirror Doors</h3>
+        
+        <p>The fourth floor's corridor was lined with doors that were perfect mirrors. Dustin could see himself reflected in each one—but the reflections were wrong. In one, he was smiling though his face felt frozen in terror. In another, he was older, withered, his hair white and skin hanging loose. In a third, he was a child, no more than five years old, holding his bicycle which had become a tricycle.</p>
+        
+        <p>The package for this floor was cold, frost forming on its surface despite the corridor's oppressive heat. It whispered in a voice that might have been his own: "Choose the self you wish to be. Choose the door that shows your destiny."</p>
+        
+        <p>Nicholas had grown quieter, his red suit darker, as if the building was draining color from him. "This one's tricky, boy. The mirrors lie, but one tells the truth you don't want to see."</p>
+        
+        <div class="puzzle-box">
+            "Reflections show what might have been,<br>
+            What could be, what should be, what you've seen.<br>
+            But only one shows what you fear—<br>
+            The door you need is the one most clear."
+        </div>
+        
+        <p>Dustin walked slowly past each mirror-door, studying his reflections. Most were strange, warped, impossible versions of himself. But the seventh door showed him exactly as he was—dirty, exhausted, terrified, clutching a bicycle in a haunted apartment building. No distortion. No lies. Just the horrible, undeniable truth of his current existence.</p>
+        
+        <p>He knocked. The mirror rippled like water. A hand emerged—not through the door, but through the mirror itself, breaking the surface as if it were liquid silver. This hand was elegant, feminine, wearing rings that glittered with stones that might have been diamonds or might have been eyes.</p>
+        
+        <p>Dustin handed over the package. The hand took it, and for just a moment, he saw through the mirror into the apartment beyond. A woman sat in a chair, beautiful and terrible, her face perfect except for the fact that she had no eyes—just smooth skin where her eyes should have been. She smiled at him, and her teeth were filed to points.</p>
+        
+        <p>"Thank you," she whispered, her voice like silk over razors. "I've been waiting so long for my ice."</p>
+        
+        <p>The door solidified. Became just a mirror again. And in it, Dustin saw something behind him—a figure made entirely of broken glass, shambling forward, arms outstretched.</p>
+        
+        <div class="warning">DON'T LOOK BACK</div>
+        
+        <p>His legs wanted to turn. Wanted to see what was coming. But he grabbed his bicycle and walked forward with Nicholas, feeling the glass creature's footsteps growing closer, closer, so close he could feel shards cutting the air behind his neck—</p>
+        
+        <p>The stairwell door slammed behind them. Silence.</p>
+        
+        <div class="pulse-counter">⚡ PULSE ACQUIRED: 10/50 ⚡</div>
+        
+        <div class="separator">* * *</div>
+        
+        <h3>Delivery Three: Floor 6 - The Breathing Walls</h3>
+        
+        <p>On the sixth floor, the walls themselves were alive. They expanded and contracted like lungs, and with each breath, they whispered secrets in languages that predated humanity. The ten doors were embedded in flesh that was warm to the touch, pulsing with veins visible just beneath the surface.</p>
+        
+        <p>The package felt heavier now, and when Dustin looked down, he saw it was leaking something dark and viscous. The liquid ran over his fingers, and where it touched his skin, he saw visions—flashes of lives he'd never lived, deaths he'd never died, choices that had led to ruin and salvation in equal measure.</p>
+        
+        <p>"This floor is alive," Nicholas said, his voice barely above a whisper. His eyes had lost their twinkle entirely, replaced by a haunted emptiness. "It knows you now. Knows your fears. Your regrets."</p>
+        
+        <div class="puzzle-box">
+            "The heart beats in rhythm with your own,<br>
+            Find the pulse that matches yours alone.<br>
+            Place your hand where the walls beat strong,<br>
+            The sixth door opens where you belong."
+        </div>
+        
+        <p>Dustin placed his hand against each section of the fleshy wall, feeling for a pulse. Most beat too fast or too slow, arhythmic and wrong. But near the sixth door, he found it—a pulse that matched his own heartbeat exactly. Thump-thump. Thump-thump. Perfectly synchronized, as if his heart and the wall's heart were one and the same.</p>
+        
+        <p>When he knocked on the sixth door, it didn't open. Instead, it absorbed his knuckles—the flesh of the door swallowing his hand up to the wrist. He tried to pull back, but the wall held him fast, warm wetness enveloping his skin. Panic surged through him.</p>
+        
+        <p>"Don't fight it," Nicholas hissed. "Give it what it wants."</p>
+        
+        <p>Dustin pushed the package forward with his free hand. The wall's flesh parted, revealing a cavity like a mouth, lined with soft tissue that resembled gums. He dropped the package inside. The mouth closed. Swallowed. And he heard a sound like satisfaction, deep and rumbling, vibrating through the entire floor.</p>
+        
+        <p>His hand was released, wet and sticky. The door—if it could even be called a door anymore—sealed shut, the flesh knitting together seamlessly.</p>
+        
+        <div class="warning">DON'T LOOK BACK</div>
+        
+        <p>Behind him, the walls began to contract violently, the corridor narrowing as the building tried to crush them. Dustin could hear the wet slapping of flesh against flesh, the squeezing pressure building. But he walked forward, Nicholas at his side, both of them moving with mechanical precision toward the stairs while the corridor closed in behind them like a throat swallowing prey.</p>
+        
+        <p>They reached the stairwell just as the corridor collapsed completely, flesh sealing against flesh with a sound like a tomb closing.</p>
+        
+        <div class="pulse-counter">⚡ PULSE ACQUIRED: 15/50 ⚡</div>
+        
+        <div class="separator">* * *</div>
+        
+        <h3>Delivery Four: Floor 8 - The Laughing Doors</h3>
+        
+        <p>The eighth floor was filled with laughter. Not joyful laughter—this was the sound of madness, of minds broken beyond repair. Each of the ten doors giggled and cackled, their voices high-pitched and wrong, like children who'd seen something they shouldn't have and couldn't stop finding it funny.</p>
+        
+        <p>The package for this floor was wrapped in newspaper from a hundred years ago, headlines screaming about disasters Dustin had never heard of. The paper felt brittle, crumbling at his touch, and the words kept rearranging themselves, forming new sentences: THEY'RE ALL LAUGHING AT YOU. YOU'RE THE JOKE. YOU ALWAYS WERE.</p>
+        
+        <div class="puzzle-box">
+            "Laughter hides the deepest pain,<br>
+            Find the door that laughs in vain.<br>
+            The eighth door's mirth is hollow, cold—<br>
+            Its joke is one that's centuries old."
+        </div>
+        
+        <p>Dustin listened to each door's laughter, trying to distinguish between them. Most laughed with varying degrees of hysteria—some manic, some gleeful, some tinged with cruelty. But the eighth door's laughter was different. It sounded forced. Desperate. Like someone laughing to avoid crying, laughing to avoid screaming, laughing because if they stopped they'd realize the full horror of their existence.</p>
+        
+        <p>He approached it. The laughter grew louder, more frantic. When he knocked, it stopped instantly—and in that sudden silence, he heard sobbing. Deep, wrenching sobs that spoke of loss beyond measure.</p>
+        
+        <p>The door opened a crack. A child's face appeared—but its eyes were ancient, filled with knowledge no child should possess. "Did you bring my memories?" it asked in a voice that creaked like old floorboards.</p>
+        
+        <p>Dustin handed over the package. The child took it with trembling hands, and as the paper touched its fingers, it began to age rapidly—child to teenager to adult to elderly to corpse to dust—all in the span of three seconds. The dust swirled and reformed back into the child, who now smiled genuinely.</p>
+        
+        <p>"Thank you," it said. "I'd forgotten what it felt like to remember."</p>
+        
+        <p>The door closed. And the laughter began again—but this time, it sounded almost happy.</p>
+        
+        <div class="warning">DON'T LOOK BACK</div>
+        
+        <p>Dustin heard his own laughter behind him. Not Nicholas's. His own. As if another version of himself was standing there, laughing at the cosmic joke of his situation. The laughter grew closer, and he felt breath on the back of his neck—his own breath, warm and familiar yet utterly wrong.</p>
+        
+        <p>But he didn't look back. Didn't acknowledge his doppelganger. Just walked forward until the stairwell swallowed him.</p>
+        
+        <div class="pulse-counter">⚡ PULSE ACQUIRED: 20/50 ⚡</div>
+        
+        <div class="separator">* * *</div>
+        
+        <h3>Delivery Five: Floor 10 - The Silent Doors</h3>
+        
+        <p>The tenth floor was absolutely silent. Not quiet—silent. The kind of silence that pressed on eardrums until they ached, the absence of sound so complete that Dustin could hear his own blood rushing through his veins, his own heartbeat thundering in his ears, the wet sound of his eyeballs moving in their sockets.</p>
+        
+        <p>The ten doors absorbed all sound. When Dustin tried to speak, no words came out. When Nicholas tried to warn him about something, his mouth moved but produced nothing—not even the whisper of breath.</p>
+        
+        <p>The package was wrapped in cloth that seemed to drink in light, making it difficult to look at directly. When Dustin held it close to his ear, he heard something inside—a single heartbeat, slow and steady, the only sound in this soundless place.</p>
+        
+        <div class="puzzle-box">
+            "In silence, truth is often found,<br>
+            The tenth door holds the only sound.<br>
+            Press your ear against each frame—<br>
+            One beats in rhythm with your name."
+        </div>
+        
+        <p>Dustin pressed his ear against each door, desperately seeking any vibration, any sound in this terrible silence. The first nine doors were absolutely dead—not even the faint hum of existence. But when he pressed his ear against the tenth door, he heard it: thump-thump, thump-thump. A heartbeat. And with each beat, he heard his name whispered: Dustin. Dustin. Dustin.</p>
+        
+        <p>He knocked—though he couldn't hear the impact of his knuckles against wood. The door opened to reveal a room filled with sound—all the sounds that had ever been made on this floor, compressed and stored like a library of noise. Voices, screams, laughter, music, breaking glass, all of it layered and echoing.</p>
+        
+        <p>A figure stood in the center, its form shifting and flickering. It held out its hand silently. Dustin gave it the package. The moment it touched the figure's palm, all sound ceased again. The figure opened the package and pulled out a single word made solid, tangible: PEACE.</p>
+        
+        <p>It smiled—and vanished. The door closed.</p>
+        
+        <div class="warning">DON'T LOOK BACK</div>
+        
+        <p>In the silence, Dustin felt something behind him. Not heard—felt. Pressure changes. Displacement of air. Something massive moving without making a sound, its presence oppressive and malevolent. He felt breath on his neck. Felt fingers almost touching his shoulder.</p>
+        
+        <p>But he walked forward, Nicholas beside him, both of them moving through the soundless corridor until they reached the stairs and sound rushed back in like a flood, almost painful in its intensity.</p>
+        
+        <div class="pulse-counter">⚡ PULSE ACQUIRED: 25/50 ⚡</div>
+        
+        <div class="separator">* * *</div>
+        
+        <h3>Delivery Six: Floor 11 - The Burning Doors</h3>
+        
+        <p>The eleventh floor was on fire—but the flames were cold. Blue flames that gave no heat, that burned without consuming, that flickered in reverse as if time itself was running backward. The ten doors were wreathed in these impossible flames, and touching them felt like plunging hands into ice water.</p>
+        
+        <p>The package for this floor was already burning with the same cold fire, frost forming on Dustin's fingers where he gripped it. Nicholas's hands were trembling now, his red suit faded almost to pink, his beard thinning. "Almost there, boy," he muttered. "Just a few more."</p>
+        
+        <div class="puzzle-box">
+            "Fire that freezes, ice that burns,<br>
+            The eleventh door is where time turns.<br>
+            Count the flames in backward motion—<br>
+            Eleven is the frozen ocean."
+        </div>
+        
+        <p>Dustin counted the flames on each door. Most had flames that numbered in the hundreds, flickering wildly. But one door—the eleventh—had exactly eleven flames, each one burning in perfect reverse, the fire flowing downward from the top of the door to the bottom, defying gravity and logic.</p>
+        
+        <p>When he knocked, the flames parted like a curtain. Beyond was a room made entirely of ice, and sitting in the center was a figure that looked like it had been frozen mid-scream, its mouth wide, eyes bulging, hands clawing at its own throat. But it was alive. Its eyes followed Dustin's movement.</p>
+        
+        <p>He placed the package at the frozen figure's feet. The moment it touched the ice, warmth flooded the room. The figure began to thaw, water streaming down its face like tears. Its mouth closed. Its expression softened into something almost peaceful.</p>
+        
+        <p>"At last," it gasped, its voice crackling like breaking ice. "At last, warmth."</p>
+        
+        <p>The door slammed shut. The cold flames roared higher.</p>
+        
+        <div class="warning">DON'T LOOK BACK</div>
+        
+        <p>Behind him, Dustin heard the crackling of ice forming—spreading across the floor, climbing the walls, reaching for his ankles with crystalline fingers. He felt the temperature plummet, felt his breath frosting in the air, felt his joints stiffening. But he didn't look back. Didn't watch the ice creature forming behind him, didn't see its frozen hand reaching for the back of his head.</p>
+        
+        <p>He reached the stairs just as his hair began to frost over.</p>
+        
+        <div class="pulse-counter">⚡ PULSE ACQUIRED: 30/50 ⚡</div>
+        
+        <div class="separator">* * *</div>
+        
+        <h3>Delivery Seven: Floor 12 - The Screaming Doors</h3>
+        
+        <p>The twelfth floor's doors were screaming. All ten of them, simultaneously, their anguish so profound that Dustin had to cover his ears. But even with his hands pressed tight against his head, the screams penetrated—not through his ears but directly into his brain, bypassing his senses entirely and lodging in his consciousness like shrapnel.</p>
+        
+        <p>The package writhed in his arms, something alive inside it, something that added its own screams to the chorus. Nicholas was barely standing now, leaning heavily on the wall, his form flickering like a bad television signal.</p>
+        
+        <div class="puzzle-box">
+            "Twelve mouths scream in endless pain,<br>
+            But one voice calls your name in vain.<br>
+            The twelfth door holds your greatest fear—<br>
+            Only you can silence what you hear."
+        </div>
+        
+        <p>Dustin forced himself to listen to each scream, trying to distinguish between them despite the agony it caused. Each door screamed differently—some in rage, some in terror, some in despair. But the twelfth door's scream was familiar. It sounded like his mother. Like his father. Like everyone he'd ever loved, all screaming his name, begging him to save them, to come back, to not leave them alone.</p>
+        
+        <p>Tears streaming down his face, he approached the twelfth door. The screaming intensified until he thought his skull would crack from the pressure. He knocked.</p>
+        
+        <p>The door opened to reveal a room filled with mouths. Just mouths. Hundreds of them, covering every surface—the walls, the ceiling, the floor—all screaming in the voices of people he knew. And in the center of the room, sitting calmly, was a figure with no mouth at all. Just smooth skin where its mouth should be.</p>
+        
+        <p>Dustin understood. He handed over the package. The figure took it, opened it, and pulled out a single mouth—lips, teeth, tongue, all complete. It pressed the mouth to its smooth face, and the flesh parted, accepting it. The figure smiled with its new mouth.</p>
+        
+        <p>And all the other mouths fell silent, disappearing one by one until only the figure's smile remained.</p>
+        
+        <p>"Thank you," it said in his mother's voice. "We can rest now."</p>
+        
+        <p>The door closed. Silence. Blessed, beautiful silence.</p>
+        
+        <div class="warning">DON'T LOOK BACK</div>
+        
+        <p>But behind him, the screaming started again—louder than before. His own voice, screaming at himself not to go forward, screaming warnings about what waited ahead, screaming that this was all a trap, that he'd never escape, that he should give up now before it got worse. His own voice, breaking with terror and desperation.</p>
+        
+        <p>Dustin gritted his teeth and walked forward, his bicycle's frame hot now, almost burning his hands. But he held on. Never let go.</p>
+        
+        <div class="pulse-counter">⚡ PULSE ACQUIRED: 35/50 ⚡</div>
+        
+        <div class="separator">* * *</div>
+        
+        <h3>Delivery Eight: Floor 13 - The Impossible Doors</h3>
+        
+        <p>The thirteenth floor. Nicholas had warned him this would be the worst. The corridor here didn't follow the laws of physics—it twisted in dimensions that shouldn't exist, doors appearing on the ceiling and floor as well as the walls. Some doors were upside down. Others phased in and out of reality. Ten doors, but they kept moving, rearranging themselves, as if the building couldn't decide on their proper placement.</p>
+        
+        <p>The final package was the heaviest yet. Not in weight—it weighed almost nothing—but in presence. It felt significant, as if the entire universe was compressed into this small parcel. When Dustin looked at it, his eyes hurt, his brain struggling to process what he was seeing.</p>
+        
+        <p>Nicholas collapsed against the wall, barely more than a ghost now. "This is it," he whispered, his voice fading. "Get this one right, and you're almost free. Get it wrong..."</p>
+        
+        <p>He didn't finish. Didn't need to.</p>
+        
+        <div class="puzzle-box">
+            "Reality bends on the thirteenth floor,<br>
+            The answer lies in folklore:<br>
+            Thirteen guests at the final feast,<br>
+            One betrayed, one was the beast.<br>
+            The thirteenth door is everywhere and nowhere,<br>
+            Find the door that isn't there."
+        </div>
+        
+        <p>Dustin examined each door, his mind reeling from the geometric impossibilities. Ten doors, all visible, all tangible. But the puzzle spoke of a door that wasn't there. He walked the corridor three times, his bicycle rolling beside him, its wheels leaving tracks that glowed faintly in the darkness.</p>
+        
+        <p>And then he saw it. Or rather, didn't see it. In the exact center of the corridor, there was a space where nothing existed. Not empty space—that implied the presence of space itself. This was an absence of existence, a hole in reality. And around this absence, the air shimmered like heat waves.</p>
+        
+        <p>The thirteenth door that wasn't a door.</p>
+        
+        <p>Dustin stepped toward it, his heart hammering. He couldn't knock on nothing. Couldn't open what didn't exist. But he understood—understanding that came from somewhere deeper than thought, some primal recognition of truth.</p>
+        
+        <p>He closed his eyes and stepped forward into the absence.</p>
+        
+        <p>Reality inverted. Inside became outside. Up became down. He was standing in a room that was the exterior of the building, looking out at an interior that contained the entire universe. And sitting in a chair that was made of time itself was a being that was and wasn't, existed and didn't exist simultaneously.</p>
+        
+        <p>It held out a hand that had never been born and would never die. Dustin placed the package in its palm.</p>
+        
+        <p>The being smiled with a face that had no features and whispered with a voice that had no sound: "You have completed the trials. You have earned your freedom. Almost."</p>
+        
+        <p>Dustin was expelled back into the corridor, stumbling, gasping. The door that wasn't there was gone. Or had always been gone. Or would be gone. Tense had no meaning here.</p>
+        
+        <div class="warning">DON'T LOOK BACK</div>
+        
+        <p>But this time, when he walked forward, nothing followed. The thirteenth floor had taken its payment and was satisfied. For now.</p>
+        
+        <div class="pulse-counter">⚡ PULSE ACQUIRED: 40/50 ⚡</div>
+        
+        <div class="blood-drip"></div>
+        
+        <h3>The Vanishing</h3>
+        
+        <p>When Dustin turned to share his relief with Nicholas, the old man was gone. Not disappeared—erased. As if he'd never been there at all. The corridor was empty except for Dustin and his bicycle. Had Nicholas ever been real? Or had he been another illusion, another trick of the building?</p>
+        
+        <p>No. Dustin refused to believe that. Nicholas had been real. Nicholas had helped him. Nicholas had been his companion through this nightmare.</p>
+        
+        <p>But now he was alone. Truly alone. With only his bicycle—his one constant, his anchor to sanity. The metal frame pulsed with warmth, as if comforting him.</p>
+        
+        <p>Dustin looked up and saw stairs leading higher. To the roof. Something called to him from above. A compulsion he couldn't resist. He grabbed his bicycle and began to climb, his legs burning with exhaustion, his mind numb from the horrors he'd witnessed.</p>
+        
+        <p>Up. Always up. Toward something. Toward the end.</p>
+        
+        <div class="separator">* * *</div>
+        
+        <h3>The Roof - The Breaking Point</h3>
+        
+        <p>The roof was vast, stretching far beyond the building's footprint should have allowed. The sky above was that same blood-red he'd seen before, roiling with clouds that moved in wrong patterns. The impossibly low-flying airplanes circled overhead, their engines screaming, their metal bodies scraping against reality itself.</p>
+        
+        <p>And standing at the edge of the roof were the figures. All of them. The tall, slim entities with their iron boxes. The red, hairy old man. The woman with the melted face. The child-thing with ancient eyes. The mouths. The frozen screamer. All of them, waiting.</p>
+        
+        <p>Dustin felt the pulse in his chest—forty points of energy, humming like electricity, wanting to burst free. But it wasn't enough. He needed fifty. Needed ten more.</p>
+        
+        <p>He collapsed to his knees, tears streaming down his face. He'd come so far. Survived so much. But it wasn't enough. It would never be enough. The building would never let him go.</p>
+        
+        <p>His hand opened, and one point of pulse floated up from his palm—a glowing orb of golden light that hung in the air before him. Just one. Mocking him with how little it was compared to what he needed.</p>
+        
+        <p>Fog began to roll across the roof, thick and gray, smelling of the sea and old graves. It surrounded him, isolated him, until he was alone in a cocoon of white nothingness with only his bicycle and that single point of pulse for company.</p>
+        
+        <p>And Dustin cried. Deep, wrenching sobs that came from the core of his being. He cried for his lost friends. For Nicholas. For the people trapped in those apartments. For himself. For the life he'd never get to live.</p>
+        
+        <div class="blood-drip"></div>
+        
+        <p>But as he cried, something stirred within him. A memory. A flash of before.</p>
+        
+        <div class="flashback">
+            <p style="text-indent: 0;">His mother's kitchen. Sunlight streaming through yellow curtains. The smell of cinnamon and coffee. His father at the table, reading the newspaper, looking up to smile at him. "Morning, champ. Sleep well?"</p>
+            
+            <p style="text-indent: 0;">His little sister tugging on his sleeve, showing him a drawing she'd made—stick figures labeled "Family" in crayon. "That's you!" she said, pointing to a figure with a bicycle. "You always have your bike!"</p>
+            
+            <p style="text-indent: 0;">Marcus laughing at something stupid. Sullivan's terrible jokes. Harriet rolling her eyes but smiling anyway. The four of them, friends since childhood, planning their futures. College. Jobs. Lives. Futures that seemed limitless, stretching out before them like an open road.</p>
+            
+            <p style="text-indent: 0;">"You can do anything you set your mind to," his mother had said once, tucking him into bed when he was small. "You're stronger than you know, Dustin. Never forget that."</p>
+        </div>
+        
+        <p>The memories flooded through him, each one a spark of light in the darkness. He saw his life—not as it was now, trapped in this nightmare, but as it had been. As it could be again. He saw love. Saw hope. Saw possibility.</p>
+        
+        <p>And with each memory, he felt something growing inside him. Not pulse. Not the building's currency. But something deeper. Something that had been there all along, buried beneath the terror and despair.</p>
+        
+        <p>Courage.</p>
+        
+        <div class="epic-moment">
+            THE AWAKENING
+        </div>
+        
+        <p>Dustin stood, wiping the tears from his face. The fog began to clear, and as it did, his bicycle began to glow. Not with red light like the building's malevolent pulse, but with golden light—warm, pure, untainted by this place's corruption.</p>
+        
+        <p>The metal frame vibrated, then lifted slightly off the ground. Dustin's eyes widened as he understood. His bicycle—his companion, his one constant through every horror—had been absorbing power all along. Every delivery. Every monster avoided. Every time he'd refused to look back. It had been gathering strength.</p>
+        
+        <p>And now, it was ready.</p>
+        
+        <p>Dustin climbed onto the seat, and the bicycle rose into the air. Actually rose, lifting him above the roof, above the building, into the blood-red sky. The wind whipped around him, but he didn't fall. The bicycle held him steady, its frame humming with power.</p>
+        
+        <p>"NO!" the entities below screamed in unison. "YOU CANNOT LEAVE! YOU ARE OURS! THE BUILDING HAS CLAIMED YOU!"</p>
+        
+        <p>But Dustin smiled—actually smiled—for the first time since entering this nightmare. "Wrong," he shouted down at them. "I never belonged to the building. I never belonged to you!"</p>
+        
+        <div class="separator">* * *</div>
+        
+        <h3>The Sky War</h3>
+        
+        <p>One of the low-flying airplanes banked toward him, its undercarriage scraping against a building's roof, sending sparks cascading into the darkness below. It was coming for him, engines screaming, ready to swat him from the sky like an insect.</p>
+        
+        <p>But Dustin's bicycle shot forward, faster than thought, streaking through the air like a golden comet. He flew straight at the airplane, and at the last possible second, the bicycle's front wheel ignited with brilliant light. They collided—bicycle and airplane—and the aircraft shattered like glass, pieces of metal and plastic exploding outward in a shower of debris.</p>
+        
+        <div class="pulse-counter">⚡ PULSE ACQUIRED: 45/50 ⚡</div>
+        
+        <p>The destruction of the plane had given him pulse! Dustin's heart soared. He could fight back. Could destroy these things that had terrorized him!</p>
+        
+        <p>Another airplane dove at him from above. Dustin pulled up, the bicycle responding to his thoughts before he even consciously directed it. He looped around the aircraft, golden light trailing behind him like wings, and struck it from behind. The plane exploded in a ball of fire that was somehow cold, the flames freezing in mid-air before falling like snow.</p>
+        
+        <div class="pulse-counter">⚡ PULSE ACQUIRED: 48/50 ⚡</div>
+        
+        <p>Two more! Just two more!</p>
+        
+        <p>The entities on the roof began to change, their forms shifting and growing, becoming massive. The red, hairy old man elongated, stretching upward until he was tall as a building, his arms reaching for Dustin with claws that could crush him like a grape.</p>
+        
+        <p>Dustin flew straight at him, the bicycle's wheels spinning so fast they became blurs of light. As he approached, he reached out and grabbed one of the many sources floating in the air—glowing orbs of power that the building had been hoarding. Resources. Materials. Energy.</p>
+        
+        <p>He absorbed the source, and his bicycle's glow intensified. Now he understood—Nicholas had mentioned gathering sources, mixing them to create pulse, but Dustin didn't need to mix them. His bicycle did it automatically, converting raw power into the pulse he needed for freedom.</p>
+        
+        <p>The old man's claw swiped at him, but Dustin banked hard, the bicycle's agility supernatural. He circled around the entity's head and struck it with his front wheel, now blazing like a meteor. The old man's head exploded in a shower of red mist.</p>
+        
+        <div class="pulse-counter">⚡ PULSE ACQUIRED: 49/50 ⚡</div>
+        
+        <p>One more. One more pulse and he was free!</p>
+        
+        <p>The building itself began to shake, and Dustin realized with horror that it was standing up. The entire Ashworth Arms, all its infinite floors and impossible geometry, was rising from the ground like a giant awakening from slumber. The building had been a creature all along, crouching, waiting, and now it was fully aware of his rebellion.</p>
+        
+        <p>Windows opened like eyes—thousands of them, all glowing red, all fixed on him with murderous intent. From each window, tendrils of black liquid began to spray out, creating a web in the sky designed to trap him.</p>
+        
+        <p>But Dustin was faster. He wove through the tendrils, the bicycle responding to his will with impossible precision. Every time he felt trapped, he'd soar upward, break free, find new space to maneuver. The building couldn't catch him. Not anymore. He was beyond its reach.</p>
+        
+        <p>And that's when he saw it—floating above the building, hovering like a dark star—a massive sphere of concentrated malevolence. The building's heart. Its core. The source of all this nightmare.</p>
+        
+        <p>Dustin knew what he had to do.</p>
+        
+        <div class="separator">* * *</div>
+        
+        <h3>The Final Strike</h3>
+        
+        <p>He flew upward, gaining altitude, the bicycle's engine (when had it gotten an engine?) roaring with righteous fury. The building's tendrils chased him, whipping through the air, but he was always just ahead, always just out of reach.</p>
+        
+        <p>Higher. Higher. Until the air grew thin and cold, until the blood-red sky began to crack, revealing something else beyond it—a glimpse of normal sky, of blue, of stars that weren't malevolent.</p>
+        
+        <p>Then he dove. Straight down, building speed, the bicycle transforming around him into something more—something that was part bicycle, part meteor, part concentrated will to survive. Golden light surrounded him completely now, a shell of pure energy.</p>
+        
+        <p>The building's heart tried to defend itself, firing beams of red light, sending waves of psychic terror, screaming with voices that promised eternal torment if he dared strike it.</p>
+        
+        <p>But Dustin didn't care. He thought of his family. Of his friends. Of sunlight and laughter and normal days filled with boring, beautiful normalcy. He thought of everything he'd lost and everything he would reclaim.</p>
+        
+        <p>And he struck the heart with every ounce of power he'd gathered.</p>
+        
+        <p>The impact was like the end of the world. Light exploded outward—not red, but gold, pure and cleansing. The building's heart shattered, fragments of darkness scattering like ashes in a wind. The building itself began to crumble, its impossible geometry collapsing, its floors folding in on themselves, its corridors becoming nothing.</p>
+        
+        <p>And from the destruction, sources erupted—hundreds of them, thousands, all the power the building had hoarded over centuries. They swirled around Dustin like a tornado of light.</p>
+        
+        <p>His bicycle absorbed them all, converting them, condensing them into pure pulse.</p>
+        
+        <div class="pulse-counter">⚡ PULSE ACQUIRED: 50/50 ⚡<br>
+        ⚡⚡⚡ ESCAPE PROTOCOL ACTIVATED ⚡⚡⚡</div>
+        
+        <div class="blood-drip"></div>
+        
+        <p>The world went white. Pure, brilliant white that washed away the red, the darkness, the horror. Dustin felt his bicycle begin to dissolve beneath him, its purpose fulfilled, its energy spent giving him this final gift.</p>
+        
+        <p>"Thank you," he whispered to his loyal companion. "Thank you for everything."</p>
+        
+        <p>The bicycle's handlebars seemed to press into his palms one last time, a final reassurance, before fading completely into light.</p>
+        
+        <p>And then Dustin was falling. Not plummeting—floating, drifting down through layers of reality, through membranes between universes, back toward something familiar. The white light began to fade, replaced by softer colors. Blue sky. Green trees. Gray pavement.</p>
+        
+        <p>He landed gently on Ashworth Street—the real Ashworth Street, in the real world, on an ordinary afternoon.</p>
+        
+        <p>Behind him, the Ashworth Arms apartment building stood silent and dark. Empty. Just another abandoned structure in a forgotten part of the city. But as he watched, it began to fade, becoming translucent, then invisible, then gone entirely. As if it had never existed at all.</p>
+        
+        <p>Or perhaps it still existed, in that other place, that pocket dimension. But without its heart, without its power, it could no longer reach into this world. Could no longer claim victims.</p>
+        
+        <p>"Dustin!"</p>
+        
+        <p>He turned and saw them—Marcus, Sullivan, and Harriet, running toward him down the street. Real. Solid. Alive and human and wonderfully, beautifully normal.</p>
+        
+        <p>"Where did you go?" Harriet demanded. "We turned around and you were just... gone!"</p>
+        
+        <p>"I..." Dustin looked down at his hands. They were clean. No black liquid. No traces of horror. "I got lost. But I found my way back."</p>
+        
+        <p>Marcus laughed and punched his shoulder. "You always were terrible with directions. Come on, let's get home."</p>
+        
+        <p>As they walked away, Dustin looked back one more time at the empty lot where the Ashworth Arms had been. For just a moment, he thought he saw a figure—an old man in a red suit, tipping his hat in farewell. Nicholas. Free at last. Or maybe never there at all.</p>
+        
+        <p>Dustin smiled and walked forward with his friends, toward home, toward light, toward life.</p>
+        
+        <p>He had escaped the apartment. He had survived the impossible. And though his bicycle was gone—dissolved into energy to power his escape—he would never forget it. Would never forget any of it.</p>
+        
+        <p>The nightmare was over.</p>
+        
+        <p>For now.</p>
+        
+        <div class="blood-drip"></div>
+        
+        <p class="ending">THE END... OR IS IT?</p>
+    </div>
+</body>
+</html>
